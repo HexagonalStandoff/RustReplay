@@ -64,7 +64,7 @@ By default the buffer only runs while a game is open. Change that in **Settings 
 
 ## Your data
 
-Everything stays on your computer unless you upload a clip. There is no telemetry. If you use a Pro key, the website stores the key's reference number, an ID made from each computer, its name and two dates, so that you can manage your computers. RustReplay asks GitHub whether there is a new version, which you can turn off under Settings, App. Settings and logs live in `%APPDATA%\RustReplay` on Windows and `~/.config/RustReplay` on Linux. The e-z.host key is kept in Windows Credential Manager or the Linux keyring.
+Everything stays on your computer unless you upload a clip. There is no telemetry. If you use a Pro key, the website stores the key's reference number, an ID made from each computer, its name and two dates, so that you can manage your computers. The ID of a computer you add is also kept for about 30 days, even if you remove it, to stop keys being passed around. RustReplay asks GitHub whether there is a new version, which you can turn off under Settings, App. Settings and logs live in `%APPDATA%\RustReplay` on Windows and `~/.config/RustReplay` on Linux. The e-z.host key is kept in Windows Credential Manager or the Linux keyring.
 
 ## Help
 

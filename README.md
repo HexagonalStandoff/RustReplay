@@ -68,7 +68,7 @@ Everything stays on your computer unless you upload a clip. There is no telemetr
 
 ## Help
 
-Found a problem? [Open an issue](https://github.com/HexagonalStandoff/RustReplay/issues). Leave your key and order number out of it.
+Ask on [Discord](https://rustreplay.hexagonalstandoff.workers.dev/discord), or [open an issue](https://github.com/HexagonalStandoff/RustReplay/issues). Leave your key and order number out of it.
 
 ## About this page
 

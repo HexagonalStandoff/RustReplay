@@ -13,9 +13,18 @@ A clipping app for Windows and Linux. It sits in the tray, keeps the last moment
 - **Separate audio tracks.** A combined track first, then Game, Discord, Microphone, any apps you pick, and everything else.
 - **Pick what is recorded.** One monitor, the active monitor, every monitor in separate files or side by side, a single window, or part of a screen. No game injection.
 - **Webcam** as an overlay you can drag, place to the pixel, round, frame and cut out from a green screen, or as its own file.
+- **"Ruri, clip that."** Say it and the clip is saved, hands on the game. Off until you switch it on, and it listens on your computer only. The first time, it downloads 16 MB.
+- **Mark a moment.** A key drops a marker while you play. The editor jumps between them.
 - **Editor.** Trim, cut out middle sections, crop (freeform, 9:16, 1:1, 16:9), and set the volume of each track.
-- **Captions.** Press one button and the app writes down what people say, with a colour for each person or each audio track. Fix, move or retype them on the timeline. It runs on your computer, understands 25 European languages, and downloads 524 MB of speech files the first time you use it.
-- **Sharing.** Copy the file, export under Discord's size limit, or upload to e-z.host with your own API key (Pro).
+- **Upright videos.** Your gameplay in the middle, your webcam on top and captions between them, for TikTok, Reels and Shorts.
+- **Blur an area**, such as a name or a chat, or have the blur follow something that moves (Pro).
+- **Captions.** Press one button and the app writes down what people say, with a colour for each person or each audio track. Fix, move or retype them on the timeline. It runs on your computer, understands 25 European languages, and downloads 524 MB of speech files the first time you use it. Silence or bleep a single word; with separate tracks only that voice goes quiet.
+- **Name titles on captions.** Give each person their own small title, above their words or in front of them.
+- **Your music on your clips.** Shows what was playing: title, artist, album and cover, with a visualiser that moves to the sound and lyrics in time with the song. Works with players that tell Windows or Linux what they play, and you can add a song by hand. Drag it where you like and change how it looks.
+- **Translated captions** (Pro). A second language under the first, or in its place: 18 languages into English and 14 out of it. About 110 to 150 MB for each.
+- **Find a clip by what was said in it**, once it has captions.
+- **Several clips at once** (Pro). Caption or export a whole selection.
+- **Sharing.** Copy the file, export for Discord (under its size limit), TikTok or YouTube, or upload to e-z.host with your own API key (Pro).
 - **Storage limit** that warns you, deletes the oldest clips, or stops saving. Favourites are never deleted automatically.
 - **Ruri**, who types, dances, films and drinks bubble tea in the corner of the app and in the overlay. She can be switched off, silenced or replaced with your own picture.
 - **Settings for all of it.** Exact sizes and positions, colours, fonts, sounds, panel order, file names, encoder tuning and editor keys. Search finds any of them, and you can save the lot to a file.
@@ -46,7 +55,12 @@ By default the buffer only runs while a game is open. Change that in **Settings 
 | Overlay | Capture controls and status icons | Also recent clips and quick settings |
 | Watermark on your videos | Logo, your @handle and our address | None |
 | Recording quality | Up to 1080p at 60 fps | Above 1080p60, as far as your PC keeps up |
-| Captions | Generate, edit, colour, in our own font | Also light up each word, and use any font |
+| Captions | Generate, edit, colour, silence words, in our own font | Also translate, light up each word, and use any font |
+| Upright videos | Yes | Also save your layouts |
+| Blur | A fixed area | Also follows what moves |
+| Music on clips | Card, bar visualiser, one line of lyrics | Also blurred cover and light backgrounds, turning record, five more visualisers, karaoke, scrolling and word-by-word lyrics, own font and colours |
+| Several clips at once | No | Yes |
+| "Ruri, clip that", markers, search by speech | Yes | Yes |
 | Upload to e-z.host | No | Yes |
 | Computers | Any number | 3 per key, swap them when you like |
 
@@ -59,6 +73,8 @@ By default the buffer only runs while a game is open. Change that in **Settings 
 - On Windows, tested on Windows 10 with an NVIDIA card only. AMD, Intel and CPU encoding are built in, and CPU encoding has been tested, but **AMD and Intel are untested**. Reports are welcome.
 - Discord is captured as one source. Voices in a call cannot be split into separate tracks. Captions tell people apart by voice, which can go wrong with quiet voices, and singing in a game's music can be written down as speech.
 - Captions have been tested on Windows and Linux.
+- Music: on macOS, songs have to be added by hand. Songs playing in a web browser are left out unless you turn them on. Lyrics come from a free public collection, so some songs are missing, and the timing of single words within a line is an estimate. A few players report their position late after you skip.
+- Showing a song's cover or lyrics does not give you the right to use the song. Video sites may mute or block clips with music in them.
 - Capturing a single window on Windows 10 draws a yellow border around it. Windows does this. Recording a monitor does not.
 - The CPU encoder always follows the bitrate, so "Fixed quality" and "Encoder effort" do nothing there.
 - Exclusive fullscreen games may record as black. Use borderless windowed.
@@ -67,7 +83,7 @@ By default the buffer only runs while a game is open. Change that in **Settings 
 
 ## Your data
 
-Everything stays on your computer unless you upload a clip. There is no telemetry. If you use a Pro key, the website stores the key's reference number, an ID made from each computer, its name and two dates, so that you can manage your computers. The ID of a computer you add is also kept for about 30 days, even if you remove it, to stop keys being passed around. RustReplay asks GitHub whether there is a new version, which you can turn off under Settings, App. It also downloads the speech files from GitHub the first time you generate captions; your sound is never sent anywhere. Settings and logs live in `%APPDATA%\RustReplay` on Windows and `~/.config/RustReplay` on Linux. The e-z.host key is kept in Windows Credential Manager or the Linux keyring.
+Everything stays on your computer unless you upload a clip. There is no telemetry. If you use a Pro key, the website stores the key's reference number, an ID made from each computer, its name and two dates, so that you can manage your computers. The ID of a computer you add is also kept for about 30 days, even if you remove it, to stop keys being passed around. RustReplay asks GitHub whether there is a new version, which you can turn off under Settings, App. It also downloads the speech files from GitHub the first time you generate captions; your sound is never sent anywhere. If you look up lyrics, the song's title, artist, album and length are sent to [lrclib.net](https://lrclib.net), and nothing else. RustReplay does this only when you press Find lyrics, or by itself for clips that show their music, if you turn that on. The songs heard are kept beside your clips, and you can turn that off under Settings, Music. Settings and logs live in `%APPDATA%\RustReplay` on Windows and `~/.config/RustReplay` on Linux. The e-z.host key is kept in Windows Credential Manager or the Linux keyring.
 
 ## Help
 

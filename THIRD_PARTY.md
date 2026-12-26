@@ -23,6 +23,14 @@ The program includes [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) (Apach
 - [pyannote segmentation 3.0](https://huggingface.co/pyannote/segmentation-3.0) by pyannote.audio, MIT
 - CAM++ speaker model trained on VoxCeleb, by [WeSpeaker](https://github.com/wenet-e2e/wespeaker), CC BY 4.0
 
+## Voice command
+
+"Ruri, clip that" uses a keyword model trained on GigaSpeech by the [k2-fsa](https://github.com/k2-fsa/sherpa-onnx/releases/tag/kws-models) project, Apache License 2.0. It is downloaded from their release page when somebody turns the voice command on. RustReplay changes six references inside `encoder.onnx` after the download, because the published file does not run otherwise.
+
+## Translated captions
+
+The [OPUS-MT](https://github.com/Helsinki-NLP/Opus-MT) models by the Language Technology Research Group at the University of Helsinki (Helsinki-NLP), converted to ONNX by [Xenova](https://huggingface.co/Xenova). Each language is downloaded unchanged from Hugging Face the first time somebody asks for it, and runs on the user's computer. Most are under the Apache License 2.0. Russian to English and English to German are under CC BY 4.0.
+
 ## Svelte
 
 The interface is built with [Svelte](https://github.com/sveltejs/svelte), under the MIT licence.
@@ -307,6 +315,7 @@ These cover every system the app can be built for, so not all of them are in eac
 | [log](https://crates.io/crates/log/0.4.35) | 0.4.35 | MIT OR Apache-2.0 |
 | [lzma-rust2](https://crates.io/crates/lzma-rust2/0.26.1) | 0.26.1 | Apache-2.0 |
 | [markup5ever](https://crates.io/crates/markup5ever/0.40.0) | 0.40.0 | MIT OR Apache-2.0 |
+| [matrixmultiply](https://crates.io/crates/matrixmultiply/0.3.11) | 0.3.11 | MIT OR Apache-2.0 |
 | [memchr](https://crates.io/crates/memchr/2.8.4) | 2.8.4 | Unlicense OR MIT |
 | [memmap2](https://crates.io/crates/memmap2/0.9.12) | 0.9.12 | MIT OR Apache-2.0 |
 | [memoffset](https://crates.io/crates/memoffset/0.9.1) | 0.9.1 | MIT |
@@ -319,6 +328,7 @@ These cover every system the app can be built for, so not all of them are in eac
 | [mio](https://crates.io/crates/mio/1.2.6) | 1.2.6 | MIT |
 | [moxcms](https://crates.io/crates/moxcms/0.8.2) | 0.8.2 | BSD-3-Clause OR Apache-2.0 |
 | [muda](https://crates.io/crates/muda/0.22.3) | 0.22.3 | Apache-2.0 OR MIT |
+| [ndarray](https://crates.io/crates/ndarray/0.17.2) | 0.17.2 | MIT OR Apache-2.0 |
 | [ndk-context](https://crates.io/crates/ndk-context/0.1.1) | 0.1.1 | MIT OR Apache-2.0 |
 | [ndk-sys](https://crates.io/crates/ndk-sys/0.6.0+11769913) | 0.6.0+11769913 | MIT OR Apache-2.0 |
 | [ndk](https://crates.io/crates/ndk/0.9.0) | 0.9.0 | MIT OR Apache-2.0 |
@@ -378,6 +388,8 @@ These cover every system the app can be built for, so not all of them are in eac
 | [openssl-probe](https://crates.io/crates/openssl-probe/0.2.2) | 0.2.2 | MIT OR Apache-2.0 |
 | [option-ext](https://crates.io/crates/option-ext/0.2.0) | 0.2.0 | MPL-2.0 |
 | [ordered-stream](https://crates.io/crates/ordered-stream/0.2.1) | 0.2.1 | MIT OR Apache-2.0 |
+| [ort](https://crates.io/crates/ort/2.0.0-rc.15) | 2.0.0-rc.15 | MIT OR Apache-2.0 |
+| [ort-sys](https://crates.io/crates/ort-sys/2.0.0-rc.15) | 2.0.0-rc.15 | MIT OR Apache-2.0 |
 | [os_info](https://crates.io/crates/os_info/3.15.0) | 3.15.0 | MIT |
 | [osakit](https://crates.io/crates/osakit/0.3.1) | 0.3.1 | MIT OR Apache-2.0 |
 | [pango-sys](https://crates.io/crates/pango-sys/0.22.11) | 0.22.11 | MIT |
@@ -421,6 +433,7 @@ These cover every system the app can be built for, so not all of them are in eac
 | [rand_core](https://crates.io/crates/rand_core/0.6.4) | 0.6.4 | MIT OR Apache-2.0 |
 | [rangemap](https://crates.io/crates/rangemap/1.10.0) | 1.10.0 | MIT/Apache-2.0 |
 | [raw-window-handle](https://crates.io/crates/raw-window-handle/0.6.2) | 0.6.2 | MIT OR Apache-2.0 OR Zlib |
+| [rawpointer](https://crates.io/crates/rawpointer/0.2.1) | 0.2.1 | MIT OR Apache-2.0 |
 | [read-fonts](https://crates.io/crates/read-fonts/0.37.0) | 0.37.0 | MIT OR Apache-2.0 |
 | [read-fonts](https://crates.io/crates/read-fonts/0.47.0) | 0.47.0 | MIT OR Apache-2.0 |
 | [realfft](https://crates.io/crates/realfft/3.5.1) | 3.5.1 | MIT |

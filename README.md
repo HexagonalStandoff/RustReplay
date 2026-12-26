@@ -14,6 +14,7 @@ A clipping app for Windows and Linux. It sits in the tray, keeps the last moment
 - **Pick what is recorded.** One monitor, the active monitor, every monitor in separate files or side by side, a single window, or part of a screen. No game injection.
 - **Webcam** as an overlay you can drag, place to the pixel, round, frame and cut out from a green screen, or as its own file.
 - **Editor.** Trim, cut out middle sections, crop (freeform, 9:16, 1:1, 16:9), and set the volume of each track.
+- **Captions.** Press one button and the app writes down what people say, with a colour for each person or each audio track. Fix, move or retype them on the timeline. It runs on your computer, understands 25 European languages, and downloads 524 MB of speech files the first time you use it.
 - **Sharing.** Copy the file, export under Discord's size limit, or upload to e-z.host with your own API key (Pro).
 - **Storage limit** that warns you, deletes the oldest clips, or stops saving. Favourites are never deleted automatically.
 - **Ruri**, who types, dances, films and drinks bubble tea in the corner of the app and in the overlay. She can be switched off, silenced or replaced with your own picture.
@@ -45,6 +46,7 @@ By default the buffer only runs while a game is open. Change that in **Settings 
 | Overlay | Capture controls and status icons | Also recent clips and quick settings |
 | Watermark on your videos | Logo, your @handle and our address | None |
 | Recording quality | Up to 1080p at 60 fps | Above 1080p60, as far as your PC keeps up |
+| Captions | Generate, edit, colour, in our own font | Also light up each word, and use any font |
 | Upload to e-z.host | No | Yes |
 | Computers | Any number | 3 per key, swap them when you like |
 
@@ -55,7 +57,8 @@ By default the buffer only runs while a game is open. Change that in **Settings 
 - Linux has been tested on X11 and on a GNOME-based Wayland session with an NVIDIA card. VA-API (AMD and Intel) and webcams are untested there.
 - Linux cannot hide RustReplay's own popups and overlay from recordings.
 - On Windows, tested on Windows 10 with an NVIDIA card only. AMD, Intel and CPU encoding are built in, and CPU encoding has been tested, but **AMD and Intel are untested**. Reports are welcome.
-- Discord is captured as one source. Voices in a call cannot be separated from each other.
+- Discord is captured as one source. Voices in a call cannot be split into separate tracks. Captions tell people apart by voice, which can go wrong with quiet voices, and singing in a game's music can be written down as speech.
+- Captions have been tested on Windows and Linux.
 - Capturing a single window on Windows 10 draws a yellow border around it. Windows does this. Recording a monitor does not.
 - The CPU encoder always follows the bitrate, so "Fixed quality" and "Encoder effort" do nothing there.
 - Exclusive fullscreen games may record as black. Use borderless windowed.
@@ -64,7 +67,7 @@ By default the buffer only runs while a game is open. Change that in **Settings 
 
 ## Your data
 
-Everything stays on your computer unless you upload a clip. There is no telemetry. If you use a Pro key, the website stores the key's reference number, an ID made from each computer, its name and two dates, so that you can manage your computers. The ID of a computer you add is also kept for about 30 days, even if you remove it, to stop keys being passed around. RustReplay asks GitHub whether there is a new version, which you can turn off under Settings, App. Settings and logs live in `%APPDATA%\RustReplay` on Windows and `~/.config/RustReplay` on Linux. The e-z.host key is kept in Windows Credential Manager or the Linux keyring.
+Everything stays on your computer unless you upload a clip. There is no telemetry. If you use a Pro key, the website stores the key's reference number, an ID made from each computer, its name and two dates, so that you can manage your computers. The ID of a computer you add is also kept for about 30 days, even if you remove it, to stop keys being passed around. RustReplay asks GitHub whether there is a new version, which you can turn off under Settings, App. It also downloads the speech files from GitHub the first time you generate captions; your sound is never sent anywhere. Settings and logs live in `%APPDATA%\RustReplay` on Windows and `~/.config/RustReplay` on Linux. The e-z.host key is kept in Windows Credential Manager or the Linux keyring.
 
 ## Help
 

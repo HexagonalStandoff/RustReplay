@@ -20,6 +20,7 @@ Onest and JetBrains Mono, both under the SIL Open Font License 1.1. Ruri Caption
 The program includes [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) (Apache License 2.0), which contains ONNX Runtime (MIT). The models below are not in the installer. They are downloaded unchanged from the sherpa-onnx project the first time somebody generates captions, and run on the user's computer.
 
 - [Parakeet TDT 0.6B v3](https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3) by NVIDIA, CC BY 4.0, converted to ONNX by the sherpa-onnx project
+- [NB-Whisper Small](https://huggingface.co/NbAiLab/nb-whisper-small) by the National Library of Norway, Apache License 2.0, converted to ONNX by [onnx-community](https://huggingface.co/onnx-community/nb-whisper-small-ONNX), only for Norwegian. The app changes the downloaded file so that it works faster and shows when each word was said
 - [pyannote segmentation 3.0](https://huggingface.co/pyannote/segmentation-3.0) by pyannote.audio, MIT
 - CAM++ speaker model trained on VoxCeleb, by [WeSpeaker](https://github.com/wenet-e2e/wespeaker), CC BY 4.0
 
@@ -30,6 +31,8 @@ The program includes [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) (Apach
 ## Translated captions
 
 The [OPUS-MT](https://github.com/Helsinki-NLP/Opus-MT) models by the Language Technology Research Group at the University of Helsinki (Helsinki-NLP), converted to ONNX by [Xenova](https://huggingface.co/Xenova). Each language is downloaded unchanged from Hugging Face the first time somebody asks for it, and runs on the user's computer. Most are under the Apache License 2.0. Russian to English and English to German are under CC BY 4.0.
+
+[M2M100](https://huggingface.co/facebook/m2m100_418M) by Meta, converted to ONNX by [Xenova](https://huggingface.co/Xenova/m2m100_418M), does every pair of languages that has no OPUS-MT files of its own here. It is downloaded unchanged from Hugging Face the first time somebody asks for such a pair, runs on the user's computer, and is under the MIT License.
 
 ## Svelte
 

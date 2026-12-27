@@ -18,10 +18,10 @@ A clipping app for Windows and Linux. It sits in the tray, keeps the last moment
 - **Editor.** Trim, cut out middle sections, crop (freeform, 9:16, 1:1, 16:9), and set the volume of each track.
 - **Upright videos.** Your gameplay in the middle, your webcam on top and captions between them, for TikTok, Reels and Shorts.
 - **Blur an area**, such as a name or a chat, or have the blur follow something that moves (Pro).
-- **Captions.** Press one button and the app writes down what people say, with a colour for each person or each audio track. Fix, move or retype them on the timeline. It runs on your computer, understands 25 European languages, and downloads 524 MB of speech files the first time you use it. Silence or bleep a single word; with separate tracks only that voice goes quiet.
+- **Captions.** Press one button and the app writes down what people say, with a colour for each person or each audio track. Fix, move or retype them on the timeline. It runs on your computer, understands Norwegian and 25 other European languages, and downloads its speech files the first time you use it (524 MB, or 446 MB for Norwegian). Silence or bleep a single word; with separate tracks only that voice goes quiet.
 - **Name titles on captions.** Give each person their own small title, above their words or in front of them.
 - **Your music on your clips.** Shows what was playing: title, artist, album and cover, with a visualiser that moves to the sound and lyrics in time with the song. Works with players that tell Windows or Linux what they play, and you can add a song by hand. Drag it where you like and change how it looks.
-- **Translated captions** (Pro). A second language under the first, or in its place: 18 languages into English and 14 out of it. About 110 to 150 MB for each.
+- **Translated captions** (Pro). A second language under the first, or in its place: from any of 64 languages into any other. Common pairs with English download about 110 to 150 MB each; one 640 MB download covers all the rest.
 - **Find a clip by what was said in it**, once it has captions.
 - **Several clips at once** (Pro). Caption or export a whole selection.
 - **Sharing.** Copy the file, export for Discord (under its size limit), TikTok or YouTube, or upload to e-z.host with your own API key (Pro).
@@ -64,7 +64,7 @@ By default the buffer only runs while a game is open. Change that in **Settings 
 | Upload to e-z.host | No | Yes |
 | Computers | Any number | 3 per key, swap them when you like |
 
-[Get Pro](https://rustreplay.hexagonalstandoff.workers.dev/buy/) · [Find a key you bought](https://rustreplay.hexagonalstandoff.workers.dev/buy/key/) · [Manage your computers](https://rustreplay.hexagonalstandoff.workers.dev/devices/)
+[Get Pro](https://rustreplay.xyz/buy/) · [Find a key you bought](https://rustreplay.xyz/buy/key/) · [Manage your computers](https://rustreplay.xyz/devices/)
 
 ## Known limits
 
@@ -87,7 +87,7 @@ Everything stays on your computer unless you upload a clip. There is no telemetr
 
 ## Help
 
-Ask on [Discord](https://rustreplay.hexagonalstandoff.workers.dev/discord), or [open an issue](https://github.com/HexagonalStandoff/RustReplay/issues). Leave your key and order number out of it.
+Ask on [Discord](https://rustreplay.xyz/discord), or [open an issue](https://github.com/HexagonalStandoff/RustReplay/issues). Leave your key and order number out of it.
 
 ## About this page
 

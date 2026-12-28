@@ -13,12 +13,18 @@ A clipping app for Windows and Linux. It sits in the tray, keeps the last moment
 - **Separate audio tracks.** A combined track first, then Game, Discord, Microphone, any apps you pick, and everything else.
 - **Pick what is recorded.** One monitor, the active monitor, every monitor in separate files or side by side, a single window, or part of a screen. No game injection.
 - **Webcam** as an overlay you can drag, place to the pixel, round, frame and cut out from a green screen, or as its own file.
-- **"Ruri, clip that."** Say it and the clip is saved, hands on the game. Off until you switch it on, and it listens on your computer only. The first time, it downloads 16 MB.
+- **"Ruri, clip that."** Say it and the clip is saved, hands on the game. Off until you switch it on, and it listens on your computer only. It works in 15 languages; English downloads 16 MB the first time. If she misses you, teach her your voice. She also takes "clip the last two minutes", "start recording", "stop recording", "mark that", "show me" and "call it ..." in English.
+- **Squad clip.** Up to six friends. Anybody can request a clip of what just happened, and the others are asked to include their perspective. Clips go straight from PC to PC, and only after a yes. The host receives everybody's view, watches them side by side and can send the squad one finished video. Joining is free, hosting needs Pro.
+- **Instant replay in the overlay.** See the last seconds again without leaving the game.
+- **Clip look (Pro).** Your music card, your name, your logo or your webcam on every clip, set up once.
+- **Reactions.** Finds laughs, screams and sudden silence in a recording. Pro cuts the best ones for you.
+- **Recap** (Pro). One short video of the evening's best moments, cut to your own music.
+- **Find a moment** (Pro, experimental). "Ruri, clip when he fell off" looks for it in what people said. Off by default, and it often misses.
 - **Mark a moment.** A key drops a marker while you play. The editor jumps between them.
 - **Editor.** Trim, cut out middle sections, crop (freeform, 9:16, 1:1, 16:9), and set the volume of each track.
 - **Upright videos.** Your gameplay in the middle, your webcam on top and captions between them, for TikTok, Reels and Shorts.
 - **Blur an area**, such as a name or a chat, or have the blur follow something that moves (Pro).
-- **Captions.** Press one button and the app writes down what people say, with a colour for each person or each audio track. Fix, move or retype them on the timeline. It runs on your computer, understands Norwegian and 25 other European languages, and downloads its speech files the first time you use it (524 MB, or 446 MB for Norwegian). Silence or bleep a single word; with separate tracks only that voice goes quiet.
+- **Captions.** Press one button and the app writes down what people say, with a colour for each person or each audio track. Fix, move or retype them on the timeline. It runs on your computer, understands 26 European languages, and downloads its speech files the first time you use it (about 500 MB). Silence or bleep a single word; with separate tracks only that voice goes quiet.
 - **Name titles on captions.** Give each person their own small title, above their words or in front of them.
 - **Your music on your clips.** Shows what was playing: title, artist, album and cover, with a visualiser that moves to the sound and lyrics in time with the song. Works with players that tell Windows or Linux what they play, and you can add a song by hand. Drag it where you like and change how it looks.
 - **Translated captions** (Pro). A second language under the first, or in its place: from any of 64 languages into any other. Common pairs with English download about 110 to 150 MB each; one 640 MB download covers all the rest.
@@ -60,7 +66,13 @@ By default the buffer only runs while a game is open. Change that in **Settings 
 | Blur | A fixed area | Also follows what moves |
 | Music on clips | Card, bar visualiser, one line of lyrics | Also blurred cover and light backgrounds, turning record, five more visualisers, karaoke, scrolling and word-by-word lyrics, own font and colours |
 | Several clips at once | No | Yes |
-| "Ruri, clip that", markers, search by speech | Yes | Yes |
+| "Ruri, clip that", more voice commands, markers, search by speech | Yes | Yes |
+| Instant replay in the overlay | Yes | Yes |
+| Squad clip | Join, share your view, get the finished video | Also host, receive every view, make one video of them |
+| Reactions in a recording | Marked | Also cut into clips for you |
+| Your own text, logo, webcam and music on every clip | Music only | Yes |
+| Recap of the evening | No | Yes |
+| Find a moment by what was said (experimental) | No | Yes |
 | Upload to e-z.host | No | Yes |
 | Computers | Any number | 3 per key, swap them when you like |
 
@@ -83,7 +95,7 @@ By default the buffer only runs while a game is open. Change that in **Settings 
 
 ## Your data
 
-Everything stays on your computer unless you upload a clip. There is no telemetry. If you use a Pro key, the website stores the key's reference number, an ID made from each computer, its name and two dates, so that you can manage your computers. The ID of a computer you add is also kept for about 30 days, even if you remove it, to stop keys being passed around. RustReplay asks GitHub whether there is a new version, which you can turn off under Settings, App. It also downloads the speech files from GitHub the first time you generate captions; your sound is never sent anywhere. When you open a clip with music in it, each song's title, artist, album and length are sent to [lrclib.net](https://lrclib.net), and nothing else. You can turn this off under Settings, Music, and look songs up one at a time instead. The songs heard are kept beside your clips, and you can turn that off under Settings, Music. Settings and logs live in `%APPDATA%\RustReplay` on Windows and `~/.config/RustReplay` on Linux. The e-z.host key is kept in Windows Credential Manager or the Linux keyring.
+Everything stays on your computer unless you upload a clip. There is no telemetry. If you use a Pro key, the website stores the key's reference number, an ID made from each computer, its name, two dates and the country it was last seen in, so that you can manage your computers. The ID of a computer you add is also kept for about 30 days, even if you remove it, to stop keys being passed around. RustReplay asks GitHub whether there is a new version, which you can turn off under Settings, App. It also downloads the speech files from GitHub the first time you generate captions; your sound is never sent anywhere. When you open a clip with music in it, each song's title, artist, album and length are sent to [lrclib.net](https://lrclib.net), and nothing else. You can turn this off under Settings, Music, and look songs up one at a time instead. The songs heard are kept beside your clips, and you can turn that off under Settings, Music. Settings and logs live in `%APPDATA%\RustReplay` on Windows and `~/.config/RustReplay` on Linux. The e-z.host key is kept in Windows Credential Manager or the Linux keyring.
 
 ## Help
 

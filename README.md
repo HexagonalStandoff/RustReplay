@@ -25,6 +25,11 @@ A clipping app for Windows and Linux. It sits in the tray, keeps the last moment
 - **Upright videos.** Your gameplay in the middle, your webcam on top and captions between them, for TikTok, Reels and Shorts.
 - **Blur an area**, such as a name or a chat, or have the blur follow something that moves (Pro).
 - **Your kills, clipped by themselves.** In Counter-Strike 2 and Dota 2, pick how many kills make a clip and how many seconds before the first one it starts. Deaths, assists and wins work too. The games report these themselves; RustReplay never reads their memory. Off until you switch it on.
+- **Teach her a moment.** Draw a box around a win banner once, and it is clipped whenever it shows up, in any game.
+- **Video editor.** Put clips, other videos, pictures and songs into one video, with transitions, effects, filters, text, animations and layers. Keyframes, speed curves, green screen, cutting to the beat, 4K and most of the looks are part of Pro.
+- **Make it postable.** Finds the best stretch of a clip, as long as you choose, upright or wide.
+- **Send to your phone** over your own Wi-Fi, with a code to scan.
+- **Controller buttons** as hotkeys, and **setups you can share** with a friend.
 - **Discord status.** Shows the game you clip and for how long. Every line, icon and button can be changed, single games can be hidden, and one switch turns it off.
 - **Captions.** Press one button and the app writes down what people say, with a colour for each person or each audio track. Fix, move or retype them on the timeline. It runs on your computer, understands 26 European languages, and downloads its speech files the first time you use it (about 500 MB). Silence or bleep a single word; with separate tracks only that voice goes quiet.
 - **Name titles on captions.** Give each person their own small title, above their words or in front of them.
@@ -67,6 +72,7 @@ By default the buffer only runs while a game is open. Change that in **Settings 
 | Upright videos | Yes | Also save your layouts |
 | Blur | A fixed area | Also follows what moves |
 | Music on clips | Card, bar visualiser, one line of lyrics | Also blurred cover and light backgrounds, turning record, five more visualisers, karaoke, scrolling and word-by-word lyrics, own font and colours |
+| Video editor | Unlimited videos, text, layers, speed, 29 looks, 1080p | Also all 72 looks, keyframes, speed curves, green screen, cutting to the beat, 4K |
 | Several clips at once | No | Yes |
 | "Ruri, clip that", more voice commands, markers, search by speech | Yes | Yes |
 | Instant replay in the overlay | Yes | Yes |

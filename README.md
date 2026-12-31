@@ -112,4 +112,4 @@ Ask on [Discord](https://rustreplay.xyz/discord), or [open an issue](https://git
 
 ## About this page
 
-This page holds the finished downloads. The source code is not published. The app includes FFmpeg under the LGPL, run as a separate program, and other libraries listed in [THIRD_PARTY.md](THIRD_PARTY.md).
+This page holds the finished downloads. The source code is not published. RustReplay is proprietary software under its [licence](LICENSE). The app includes FFmpeg under the LGPL, run as a separate program, and other libraries listed in [THIRD_PARTY.md](THIRD_PARTY.md).

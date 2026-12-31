@@ -37,7 +37,7 @@ A clipping app for Windows and Linux. It sits in the tray, keeps the last moment
 - **Translated captions** (Pro). A second language under the first, or in its place: from any of 64 languages into any other. Common pairs with English download about 110 to 150 MB each; one 640 MB download covers all the rest.
 - **Find a clip by what was said in it**, once it has captions.
 - **Several clips at once** (Pro). Caption or export a whole selection.
-- **Sharing.** Copy the file, export for Discord (under its size limit), TikTok or YouTube, or upload to e-z.host with your own API key (Pro).
+- **Sharing.** Copy the file, export for Discord (under its size limit), TikTok or YouTube, upload to RustReplay for a link on your own subdomain (Pro), or to e-z.host with your own API key (Pro).
 - **Storage limit** that warns you, deletes the oldest clips, or stops saving. Favourites are never deleted automatically.
 - **Ruri**, who types, dances, films and drinks bubble tea in the corner of the app and in the overlay. She can be switched off, silenced or replaced with your own picture.
 - **Settings for all of it.** Exact sizes and positions, colours, fonts, sounds, panel order, file names, encoder tuning and editor keys. Search finds any of them, and you can save the lot to a file.
@@ -81,6 +81,7 @@ By default the buffer only runs while a game is open. Change that in **Settings 
 | Your own text, logo, webcam and music on every clip | Music only | Yes |
 | Recap of the evening | No | Yes |
 | Find a moment by what was said (experimental) | No | Yes |
+| RustReplay uploads: links for pictures, clips, sound and text, up to 10 MB a file and 200 MB in all | No | Yes |
 | Upload to e-z.host | No | Yes |
 | Computers | Any number | 3 per key, swap them when you like |
 
@@ -103,7 +104,7 @@ By default the buffer only runs while a game is open. Change that in **Settings 
 
 ## Your data
 
-Your clips stay on your computer unless you upload one or share it in a squad. There is no telemetry. While the Discord status is on, the Discord app on your computer is given the name of your game and when you started it, and Discord shows that to others. Game names and icons come from Discord's public list, which is downloaded whole about once a month. If you use a Pro key, the website stores the key's reference number, an ID made from each computer, its name, two dates and the country it was last seen in, so that you can manage your computers. The ID of a computer you add is also kept for about 30 days, even if you remove it, to stop keys being passed around. RustReplay asks GitHub whether there is a new version, which you can turn off under Settings, App. It also downloads the speech files from GitHub the first time you generate captions; your sound is never sent anywhere. When you open a clip with music in it, each song's title, artist, album and length are sent to [lrclib.net](https://lrclib.net), and nothing else. You can turn this off under Settings, Music, and look songs up one at a time instead. The songs heard are kept beside your clips, and you can turn that off under Settings, Music. Settings and logs live in `%APPDATA%\RustReplay` on Windows and `~/.config/RustReplay` on Linux. The e-z.host key is kept in Windows Credential Manager or the Linux keyring.
+Your clips stay on your computer unless you upload one or share it in a squad. There is no telemetry. While the Discord status is on, the Discord app on your computer is given the name of your game and when you started it, and Discord shows that to others. Game names and icons come from Discord's public list, which is downloaded whole about once a month. If you use a Pro key, the website stores the key's reference number, an ID made from each computer, its name, two dates and the country it was last seen in, so that you can manage your computers. The ID of a computer you add is also kept for about 30 days, even if you remove it, to stop keys being passed around. RustReplay asks GitHub whether there is a new version, which you can turn off under Settings, App. It also downloads the speech files from GitHub the first time you generate captions; your sound is never sent anywhere. When you open a clip with music in it, each song's title, artist, album and length are sent to [lrclib.net](https://lrclib.net), and nothing else. You can turn this off under Settings, Music, and look songs up one at a time instead. The songs heard are kept beside your clips, and you can turn that off under Settings, Music. Settings and logs live in `%APPDATA%\RustReplay` on Windows and `~/.config/RustReplay` on Linux. If you upload to RustReplay (Pro), the file, its name and size, the date, your upload settings and your key's reference number are kept, and anybody with the link can open the file. Delete files from the Uploads page at any time. Pictures uploaded as you copy them (off until you switch it on) are deleted after 1, 7 or 30 days. The e-z.host key is kept in Windows Credential Manager or the Linux keyring.
 
 ## Help
 

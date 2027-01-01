@@ -11,24 +11,21 @@ You may install and use RustReplay free of charge on any number of your computer
 A Pro key is bought once and does not expire. It is for you alone, on up to three of your own computers, added from the same country; you can swap them. Do not sell, share or publish a key. A key that has been shared or published, or whose payment has been reversed, may be switched off.
 
 3. What you may not do
-Do not sell, rent or redistribute RustReplay or a changed copy of it. Do not get around the key check, the free version's limits or the limits of the upload service. Do not copy, change or reverse engineer RustReplay, except where the law or section 5 allows it anyway. You may link to the official downloads as much as you like.
+Do not sell, rent or redistribute RustReplay or a changed copy of it. Do not get around the key check or the free version's limits. Do not copy, change or reverse engineer RustReplay, except where the law or section 4 allows it anyway. You may link to the official downloads as much as you like.
 
-4. Uploads
-RustReplay Pro can upload files to RustReplay's own host, or to e-z.host under its terms. Anybody who has a link can open it. You are responsible for what you upload: nothing illegal, nothing you have no right to share, no sexual content involving minors, no private information or intimate pictures of other people without their consent, and no malware. Files that break this may be removed without notice and the key may be barred from uploading. The service has size limits, may change, and is not a backup: keep your own copies.
-
-5. Other people's software
+4. Other people's software
 RustReplay includes and downloads software, fonts and models by others, listed in THIRD_PARTY.md, each under its own licence. Those licences apply to those parts and come first where they disagree with this one. In particular, you may replace the FFmpeg files with your own compatible build, and reverse engineer RustReplay as far as the GNU LGPL requires for that.
 
-6. No warranty
+5. No warranty
 RustReplay is provided as it is. As far as the law allows, there is no warranty of any kind, including that it will work on your computer, keep every clip or stay available.
 
-7. Liability
+6. Liability
 As far as the law allows, HexagonalStandoff is not liable for indirect or consequential loss, or for lost data, and is liable in total for no more than what you paid for RustReplay.
 
-8. Your rights
+7. Your rights
 Nothing here takes away rights you have as a consumer that cannot be taken away by agreement.
 
-9. Ending
+8. Ending
 This agreement ends if you break it, and you must then stop using RustReplay.
 
 Questions: https://rustreplay.xyz/discord

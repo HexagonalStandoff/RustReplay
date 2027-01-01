@@ -38,6 +38,7 @@ A clipping app for Windows and Linux. It sits in the tray, keeps the last moment
 - **Find a clip by what was said in it**, once it has captions.
 - **Several clips at once** (Pro). Caption or export a whole selection.
 - **Sharing.** Copy the file, export for Discord (under its size limit), TikTok or YouTube, or send it to your phone.
+- **Bring your old clips along.** Finds clips from Medal, NVIDIA, AMD, OBS, Discord, Outplayed, Xbox Game Bar, Bandicam, Action! and Roblox on your drives, and copies or moves the ones you tick into your library.
 - **Storage limit** that warns you, deletes the oldest clips, or stops saving. Favourites are never deleted automatically.
 - **Ruri**, who types, dances, films and drinks bubble tea in the corner of the app and in the overlay. She can be switched off, silenced or replaced with your own picture.
 - **Settings for all of it.** Exact sizes and positions, colours, fonts, sounds, panel order, file names, encoder tuning and editor keys. Search finds any of them, and you can save the lot to a file.
@@ -66,7 +67,7 @@ By default the buffer only runs while a game is open. Change that in **Settings 
 | Price | $0 | $4.99, once |
 | Replay, recording, separate audio, editor | Yes | Yes |
 | Overlay | Capture controls and status icons | Also recent clips and quick settings |
-| Watermark on your videos | Logo, your @handle and our address | None |
+| Watermark on your videos | Logo, your @handle and our address | None, unless you switch it on |
 | Recording quality | Up to 1080p at 60 fps | Above 1080p60, as far as your PC keeps up |
 | Captions | Generate, edit, colour, silence words, in our own font | Also translate, light up each word, and use any font |
 | Upright videos | Yes | Also save your layouts |
